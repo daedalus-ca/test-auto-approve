@@ -31,3 +31,4 @@ Test github pipeline to auto approve a flake bump.
 * Create two organization secrets:
   * GH_AUTO_APPROVE_APP_ID
   * GH_AUTO_APPROVE_APP_PRIVATE_KEY
+
